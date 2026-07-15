@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3k0072/v1
 canonical_location: https://kanripo.org/bkk/KR3k0072/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 詩律武賦
   identifiers:
@@ -16,11 +16,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3k0072_001.yaml, hash: 'sha256:8ce13288327a0f801a49547ac9ba88238bff851958e5a02f27057c69e1565bd0'}
-  - {seq: 2, filename: KR3k0072_002.yaml, hash: 'sha256:611cf1c16f599e9cabe37b449a83e234c50341a78634be3b4ee7dd5c82563652'}
+  - {seq: 1, filename: KR3k0072_001.yaml, hash: 'sha256:adaaae82460bad36c12ae63a07b9a8882956352f01fe734c6029eeaeb24aadce'}
+  - {seq: 2, filename: KR3k0072_002.yaml, hash: 'sha256:4a35eafa96a0f71866595a540152c5f51d0403bee3a204a5553594105e972c2a'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3k0072_001.markers.yaml, hash: 'sha256:39dbd499715f2406b7bd90fa14cd50d80c760e4f848df71590be611fc9164989'}
-  - {seq: 2, role: markers, filename: assets/KR3k0072_002.markers.yaml, hash: 'sha256:0a0bba7bd6b541e8cfb218d4cce4e9443be70984d761072951b40c948df0ca9c'}
+  - {seq: 1, role: markers, filename: assets/KR3k0072_001.markers.yaml, hash: 'sha256:9e9077dd2fad6c86216488e17ce2acf9d1e04beac673d168e7a878b5c51d4e77'}
+  - {seq: 2, role: markers, filename: assets/KR3k0072_002.markers.yaml, hash: 'sha256:c6607a983424133a1cb01c8bbb45675333593b4327dbbe7815c2a476a49684a8'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,4 +42,7 @@ table_of_contents:
   label: 酒飲門
   type: section
   level: 1
-hash: sha256:b0cc99c049809bc50927e2ead35059302b41a4d2369fdfba69860993627a37dc
+hash: sha256:aa59b1a200575c3feaf1739b1e760c2ad26c2be171086ce52ac9bca445fd1966
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
